@@ -2,12 +2,111 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Prodaniuk Ostap">
-    <title>Туризм - Про нас</title>
+    <title>Туристичні напрямки - Таблиці</title>
 </head>
-<body>
-    <h1>Про нашу туристичну компанію</h1>
-    <p>На цій сторінці ви можете дізнатися більше про нашу туристичну компанію, нашу історію, місію та цінності. Ми допомагаємо людям відкривати нові місця та отримувати незабутні враження від подорожей.</p>
+<body bgcolor="#f0fff0" link="#0066cc" vlink="#663399" alink="#ff0000">
+
+    <h1>Туристичні напрямки світу</h1>
+    
+    <p><b>Подорожі</b> — це можливість відкрити для себе нові горизонти. <i>Кожен континент</i> має свої унікальні принади та особливості.</p>
+    
+    <p>Плануючи відпустку, варто враховувати <b>сезонність</b>, бюджет та особисті вподобання. Нижче представлені таблиці з популярними напрямками.</p>
+
+    <!-- Проста таблиця 3x4 (пункт 3) -->
+    <h2>Популярні туристичні місця</h2>
+    <table border="2" width="80%">
+        <caption><b>ТОП напрямки для відпочинку</b></caption>
+        
+        <tr align="center" bgcolor="#4682B4">
+            <th><font color="white">Франція</font></th>
+            <th><font color="white">Італія</font></th>
+            <th><font color="white">Іспанія</font></th>
+            <th><font color="white">Греція</font></th>
+        </tr>
+        
+        <!-- Перший рядок - картинки -->
+        <tr align="center">
+            <td><img src="https://picsum.photos/id/318/100/80" width="100" height="80" alt="Париж"></td>
+            <td><img src="https://picsum.photos/id/1040/100/80" width="100" height="80" alt="Рим"></td>
+            <td><img src="https://picsum.photos/id/1042/100/80" width="100" height="80" alt="Барселона"></td>
+            <td><img src="https://picsum.photos/id/1049/100/80" width="100" height="80" alt="Афіни"></td>
+        </tr>
+        
+        <!-- Другий рядок - гіперпосилання -->
+        <tr align="center">
+            <td><a href="https://uk.wikipedia.org/wiki/Париж" target="_blank">Детальніше про Париж</a></td>
+            <td><a href="https://uk.wikipedia.org/wiki/Рим" target="_blank">Детальніше про Рим</a></td>
+            <td><a href="https://uk.wikipedia.org/wiki/Барселона" target="_blank">Детальніше про Барселону</a></td>
+            <td><a href="https://uk.wikipedia.org/wiki/Афіни" target="_blank">Детальніше про Афіни</a></td>
+        </tr>
+        
+        <!-- Третій рядок - текст -->
+        <tr align="center">
+            <td>Ейфелева вежа, Лувр</td>
+            <td>Колізей, Ватикан</td>
+            <td>Саграда Фамілія</td>
+            <td>Акрополь, острови</td>
+        </tr>
+    </table>
+
+    <br><br>
+    
+    <!-- Складна таблиця (пункт 4) -->
+    <h2 id="europe">Детальна інформація про тури в Європу</h2>
+    
+    <table border="2" cellspacing="8" cellpadding="12" width="90%">
+        <caption><b>Порівняння туристичних турів</b></caption>
+        
+        <colgroup>
+            <col width="15%">
+            <col span="2" width="25%">
+            <col width="35%">
+        </colgroup>
+
+        <tr align="center">
+            <th>Сезон</th>
+            <th>Країна</th>
+            <th>Ціна (від)</th>
+            <th>Що включено</th>
+        </tr>
+        
+        <tr align="center" valign="middle">
+            <td rowspan="2"><b>Літо</b></td>
+            <td align="left">Хорватія</td>
+            <td>500€</td>
+            <td>Переліт, готель 4*, сніданки</td>
+        </tr>
+        <tr align="right" valign="top">
+            <td>Чорногорія</td>
+            <td>400€</td>
+            <td>Переліт, апартаменти, трансфер</td>
+        </tr>
+        
+        <tr align="center" valign="middle">
+            <td rowspan="2"><b>Зима</b></td>
+            <td align="left">Австрія (лижі)</td>
+            <td>800€</td>
+            <td>Переліт, готель, скіпас</td>
+        </tr>
+        <tr align="center" valign="bottom">
+            <td>Швейцарія</td>
+            <td>1200€</td>
+            <td>Все включено, преміум</td>
+        </tr>
+        
+        <tr align="center">
+            <td><b>Весна/Осінь</b></td>
+            <td colspan="2">Екскурсійні тури по всій Європі</td>
+            <td>Від 300€ — автобусні тури з гідом</td>
+        </tr>
+    </table>
+
+    <br><br>
+    <h3>Навігація по сайту:</h3>
+    <p><a href="index.html">Головна сторінка</a></p>
+    <p><a href="contacts.html">Корисні ресурси (Iframe)</a></p>
+    <p><a href="gallery.html">Галерея подорожей</a></p>
+
 </body>
 </html>
