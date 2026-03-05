@@ -53,7 +53,45 @@
         <dd>Відпочинок у сільській місцевості з можливістю ознайомлення з сільським господарством.</dd>
     </dl>
 
-    <br><br><br>
+    <!-- ============ СЕКЦІЯ З DIV ТА SPAN ЕЛЕМЕНТАМИ ============ -->
+    <h2>Популярні напрямки</h2>
+    <p>Відкрийте для себе найкращі туристичні місця:</p>
+
+    <!-- Контейнер з position: relative для позиціонування -->
+    <div class="destinations-container">
+        
+        <!-- Плаваючий блок (float: left) -->
+        <div class="destination-card float-left">
+            <h3>🏖️ Мальдіви</h3>
+            <p>Райські острови з <span class="highlight-span">білосніжними пляжами</span> та кристально чистою водою.</p>
+            <a href="#" class="card-link">Дізнатися більше</a>
+        </div>
+
+        <!-- Плаваючий блок (float: left) -->
+        <div class="destination-card float-left">
+            <h3>🗼 Париж</h3>
+            <p>Місто кохання з <span class="accent-span">Ейфелевою вежею</span> та вишуканою кухнею.</p>
+            <a href="#" class="card-link">Дізнатися більше</a>
+        </div>
+
+        <!-- Плаваючий блок (float: left) -->
+        <div class="destination-card float-left">
+            <h3>🏔️ Швейцарські Альпи</h3>
+            <p>Величні гори для <span class="highlight-span">активного відпочинку</span> та лижного спорту.</p>
+            <a href="#" class="card-link">Дізнатися більше</a>
+        </div>
+
+        <!-- Clearfix для очищення float -->
+        <div class="clearfix"></div>
+    </div>
+
+    <!-- Блок з position: relative та вкладеним absolute -->
+    <div class="promo-banner">
+        <span class="promo-text">Знижка <span class="discount-value">-20%</span> на літні тури!</span>
+        <div class="promo-badge">ХІТ</div>
+    </div>
+
+    <br><br>
     <h3 id="bottom">Корисна інформація</h3>
     <p class="info-block"><b>Порада мандрівнику:</b> завжди плануйте подорож заздалегідь та бронюйте житло!</p>
     
