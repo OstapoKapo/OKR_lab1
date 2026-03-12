@@ -78,10 +78,29 @@
         <div class="clearfix"></div>
     </div>
 
+
     <div class="promo-banner">
         <span class="promo-text">Знижка <span class="discount-value">-20%</span> на літні тури!</span>
         <div class="promo-badge">ХІТ</div>
     </div>
+
+    <!-- Секція для демонстрації подій миші та drag-and-drop (Лабораторна №3) -->
+    <section id="mouse-events-demo" style="background:#fff8e1;border:2px solid #ffe082;padding:22px 14px;margin:18px 0 16px 0;border-radius:16px;box-shadow:0 2px 8px #ffe082;max-width:700px">
+        <h2 style="color:#f9a825;text-align:center;margin-bottom:18px">Інтерактив: обери та перетягни тур!</h2>
+        <div style="display:flex;gap:24px;justify-content:center;align-items:flex-start;flex-wrap:wrap">
+            <ul id="tour-mouse-list" style="list-style:none;padding:0;margin:0;min-width:180px">
+                <li class="tour-mouse-item" style="padding:10px 18px;margin-bottom:8px;background:#fffde7;border:1px solid #ffe082;border-radius:8px;cursor:pointer;transition:background 0.2s">Тур на Мальдіви</li>
+                <li class="tour-mouse-item" style="padding:10px 18px;margin-bottom:8px;background:#fffde7;border:1px solid #ffe082;border-radius:8px;cursor:pointer;transition:background 0.2s">Тур у Париж</li>
+                <li class="tour-mouse-item" style="padding:10px 18px;margin-bottom:8px;background:#fffde7;border:1px solid #ffe082;border-radius:8px;cursor:pointer;transition:background 0.2s">Тур у Швейцарські Альпи</li>
+            </ul>
+            <div style="min-width:220px;text-align:center">
+                <div id="drag-zone" style="height:120px;background:#e3f2fd;border:2px dashed #90caf9;border-radius:12px;display:flex;align-items:center;justify-content:center;min-width:200px;position:relative">
+                    <img id="drag-img" src="https://picsum.photos/id/1043/80/80" alt="Тур на Мальдіви" style="width:80px;height:80px;border-radius:12px;cursor:grab;position:absolute;left:60px;top:20px;">
+                    <span style="color:#90caf9;position:absolute;bottom:8px;left:0;right:0;font-size:14px">Перетягніть зображення у цю зону</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <br><br>
     <h3 id="bottom">Корисна інформація</h3>

@@ -1,3 +1,65 @@
+// --- Лабораторна №3: Mouse Events та Drag-and-Drop ---
+
+// 1. Mouseover/mouseout для списку турів
+window.addEventListener('DOMContentLoaded', function() {
+    const tourList = document.getElementById('tour-mouse-list');
+    if (tourList) {
+        tourList.addEventListener('mouseover', function(e) {
+            if (e.target.classList.contains('tour-mouse-item')) {
+                e.target.style.background = '#ffe082';
+                e.target.style.color = '#6d4c00';
+            }
+        });
+        tourList.addEventListener('mouseout', function(e) {
+            if (e.target.classList.contains('tour-mouse-item')) {
+                // Повертаємо стиль, якщо миша пішла з елемента
+                if (!e.relatedTarget || !e.relatedTarget.classList || !e.relatedTarget.classList.contains('tour-mouse-item')) {
+                    e.target.style.background = '#fffde7';
+                    e.target.style.color = '';
+                }
+            }
+        });
+    }
+
+    // 2. Drag-and-drop для зображення туру
+    const dragImg = document.getElementById('drag-img');
+    const dragZone = document.getElementById('drag-zone');
+    let offsetX, offsetY, isDragging = false;
+
+
+    if (dragImg && dragZone) {
+        // Вимикаємо стандартний drag для img
+        dragImg.ondragstart = function() { return false; };
+        dragImg.addEventListener('mousedown', function(e) {
+            isDragging = true;
+            dragImg.style.cursor = 'grabbing';
+            offsetX = e.offsetX;
+            offsetY = e.offsetY;
+            document.body.style.userSelect = 'none';
+        });
+
+        document.addEventListener('mousemove', function(e) {
+            if (isDragging) {
+                let rect = dragZone.getBoundingClientRect();
+                let x = e.clientX - rect.left - offsetX;
+                let y = e.clientY - rect.top - offsetY;
+                // Обмеження в межах dragZone
+                x = Math.max(0, Math.min(x, rect.width - dragImg.offsetWidth));
+                y = Math.max(0, Math.min(y, rect.height - dragImg.offsetHeight));
+                dragImg.style.left = x + 'px';
+                dragImg.style.top = y + 'px';
+            }
+        });
+
+        document.addEventListener('mouseup', function(e) {
+            if (isDragging) {
+                isDragging = false;
+                dragImg.style.cursor = 'grab';
+                document.body.style.userSelect = '';
+            }
+        });
+    }
+});
 // tourism.js
 // Лабораторна робота: інтеграція JS-функцій у тематику туристичної агенції
 
