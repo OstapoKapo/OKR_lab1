@@ -368,10 +368,13 @@ dl > dd {
     border-radius: 4px;
     padding: 10px !important;
 }
+.navigation-section p {
+    border-left: 3px solid #39e622;
+    padding-left: 10px;
+    margin: 8px 0;
+}
 
-/* ============ БЛОЧНІ ЕЛЕМЕНТИ (DIV) ТА ПОЗИЦІОНУВАННЯ ============ */
 
-/* Контейнер для карток з position: relative */
 .destinations-container {
     position: relative;
     width: 100%;
@@ -381,7 +384,6 @@ dl > dd {
     margin: 20px 0;
 }
 
-/* Картка напрямку (блочний елемент div) */
 .destination-card {
     width: 28%;
     min-height: 180px;
@@ -394,32 +396,25 @@ dl > dd {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Ефект при наведенні на картку */
 .destination-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
 
-/* ============ FLOAT - ПЛАВАЮЧІ БЛОКИ ============ */
 
-/* Плаваючий блок зліва */
 .float-left {
     float: left;
 }
 
-/* Плаваючий блок справа */
 .float-right {
     float: right;
 }
 
-/* Clearfix для очищення float */
 .clearfix {
     clear: both;
 }
 
-/* ============ РЯДКОВІ ЕЛЕМЕНТИ (SPAN) ============ */
 
-/* Span для виділення тексту */
 .highlight-span {
     background-color: #fff3cd;
     padding: 2px 6px;
@@ -428,14 +423,12 @@ dl > dd {
     color: #856404;
 }
 
-/* Span для акцентування */
 .accent-span {
     color: #e74c3c;
     font-style: italic;
     font-weight: bold;
 }
 
-/* Span для знижки */
 .discount-value {
     font-size: 1.3em;
     font-weight: bold;
@@ -445,9 +438,7 @@ dl > dd {
     border-radius: 5px;
 }
 
-/* ============ POSITION: RELATIVE ТА ABSOLUTE ============ */
 
-/* Промо-банер з position: relative */
 .promo-banner {
     position: relative;
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -458,13 +449,11 @@ dl > dd {
     text-align: center;
 }
 
-/* Текст у промо-банері */
 .promo-text {
     font-size: 1.4em;
     font-weight: bold;
 }
 
-/* Бейдж з position: absolute */
 .promo-badge {
     position: absolute;
     top: -10px;
@@ -478,9 +467,7 @@ dl > dd {
     box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
 }
 
-/* ============ ПСЕВДОКЛАСИ ДЛЯ ПОСИЛАНЬ ============ */
 
-/* Посилання в картках */
 .card-link:link {
     color: #3498db;
     text-decoration: none;
@@ -509,51 +496,41 @@ dl > dd {
     transform: scale(0.95);
 }
 
-/* ============ ПСЕВДОКЛАС :first-child ============ */
 
-/* Перша картка напрямку отримує особливий стиль */
 .destination-card:first-child {
     border-color: #f1c40f;
     background-color: #fef9e7;
 }
 
-/* Перший елемент списку */
 ul li:first-child {
     font-weight: bold;
     color: #2c3e50;
 }
 
-/* ============ ПСЕВДОЕЛЕМЕНТИ ::before ТА ::after ============ */
 
-/* Додавання іконки перед заголовком картки */
 .destination-card h3::before {
     content: "✈️ ";
 }
 
-/* Додавання стрілки після посилання картки */
 .card-link::after {
     content: " →";
     transition: margin-left 0.3s ease;
 }
 
-/* Анімація стрілки при наведенні */
 .card-link:hover::after {
     margin-left: 5px;
 }
 
-/* Декоративна лінія перед промо-текстом */
 .promo-text::before {
     content: "★ ";
     color: #f1c40f;
 }
 
-/* Декоративна лінія після промо-тексту */
 .promo-text::after {
     content: " ★";
     color: #f1c40f;
 }
 
-/* Лапки для виділеного тексту */
 .highlight-span::before {
     content: "«";
 }
