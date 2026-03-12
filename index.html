@@ -78,10 +78,42 @@
         <div class="clearfix"></div>
     </div>
 
+
     <div class="promo-banner">
         <span class="promo-text">Знижка <span class="discount-value">-20%</span> на літні тури!</span>
         <div class="promo-badge">ХІТ</div>
     </div>
+
+    <!-- Блок інтерактиву туристичної агенції (Лабораторна №2) -->
+    <section id="tour-interactive" style="background:#f3f9ff;border:2px solid #90caf9;padding:24px 16px;margin:32px 0 16px 0;border-radius:16px;box-shadow:0 2px 8px #b3e5fc;max-width:700px">
+        <h2 style="color:#1976d2;text-align:center;margin-bottom:18px">Інтерактив туристичної агенції</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:18px">
+            <button id="mouse-attr-btn" onclick="mouseAttrHandler(event)">Клік через атрибут</button>
+            <button id="mouse-prop-btn">Клік через властивість</button>
+            <button id="mouse-multi-btn">Клік з кількома обробниками</button>
+            <button id="mouse-object-btn">Клік з об'єктом-обробником</button>
+            <button id="mouse-remove-btn">Клік для видалення обробника</button>
+        </div>
+        <h3 style="margin-top:0.5em">Обери тур для підсвічування:</h3>
+        <ul id="tour-list" style="max-width:350px;margin:auto auto 18px auto;padding:0 0 0 18px">
+            <li>Тур до Єгипту</li>
+            <li>Тур до Туреччини</li>
+            <li>Тур до Франції</li>
+            <li>Тур до Італії</li>
+        </ul>
+        <h3 style="margin-top:0.5em">Меню дій:</h3>
+        <div id="menu" style="display:flex;gap:10px;justify-content:center;margin-bottom:18px">
+            <button data-action="greet">Вітання</button>
+            <button data-action="tour-dialog">Підібрати тур</button>
+            <button data-action="change-bg">Змінити фон</button>
+            <button data-action="promo">Додати акцію</button>
+        </div>
+        <h3 style="margin-top:0.5em">Додаткові можливості:</h3>
+        <div style="display:flex;gap:10px;justify-content:center">
+            <button data-behavior="highlight">Підсвітити заголовок</button>
+            <button data-behavior="removePromo">Видалити акцію</button>
+        </div>
+    </section>
 
     <br><br>
     <h3 id="bottom">Корисна інформація</h3>
@@ -93,6 +125,7 @@
         <p><a href="contacts.html">Корисні ресурси (Iframe)</a></p>
         <p><a href="gallery.html">Галерея подорожей</a></p>
     </div>
+
 
 </body>
 </body>

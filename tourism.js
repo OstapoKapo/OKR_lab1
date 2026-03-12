@@ -1,3 +1,74 @@
+// --- Лабораторна №2: Події миші, список, меню, поведінка ---
+
+// 1. Події миші
+function mouseAttrHandler(e) {
+    alert('Клік по кнопці через атрибут!');
+}
+
+// Через властивість
+window.onload = function() {
+    // Кнопка через властивість
+    document.getElementById('mouse-prop-btn').onclick = function(e) {
+        alert('Клік по кнопці через властивість!');
+    };
+
+    // Кілька обробників через addEventListener
+    let multiBtn = document.getElementById('mouse-multi-btn');
+    function handler1() { alert('Перший обробник!'); }
+    function handler2() { alert('Другий обробник!'); }
+    multiBtn.addEventListener('click', handler1);
+    multiBtn.addEventListener('click', handler2);
+
+    // Об'єкт-обробник з handleEvent
+    let objHandler = {
+        handleEvent(event) {
+            alert('Обробник-обʼєкт! Елемент: ' + event.currentTarget.tagName);
+        }
+    };
+    let objBtn = document.getElementById('mouse-object-btn');
+    objBtn.addEventListener('click', objHandler);
+
+    // Видалення обробника
+    let removeBtn = document.getElementById('mouse-remove-btn');
+    function toRemove() { alert('Цей обробник буде видалено після кліку!'); }
+    removeBtn.addEventListener('click', toRemove);
+    removeBtn.addEventListener('click', function removeHandler() {
+        removeBtn.removeEventListener('click', toRemove);
+        alert('Обробник видалено!');
+    }, { once: true });
+
+    // 2. Список: підсвічування через event.target
+    let tourList = document.getElementById('tour-list');
+    tourList.onclick = function(e) {
+        if (e.target.tagName === 'LI') {
+            // Знімаємо підсвічування з усіх
+            Array.from(tourList.children).forEach(li => li.style.background = '');
+            // Підсвічуємо вибраний
+            e.target.style.background = '#ffe082';
+        }
+    };
+
+    // 3. Меню з data-*
+    document.getElementById('menu').onclick = function(e) {
+        if (e.target.tagName === 'BUTTON') {
+            let action = e.target.dataset.action;
+            if (action === 'greet') greetUser();
+            if (action === 'tour-dialog') userTourDialog();
+            if (action === 'change-bg') changeBackgroundFor30s();
+            if (action === 'promo') addPromoBlock();
+        }
+    };
+
+    // 4. Поведінка через data-behavior
+    document.body.addEventListener('click', function(e) {
+        if (e.target.dataset.behavior === 'highlight') {
+            document.getElementById('main-title').style.background = '#ffd54f';
+        }
+        if (e.target.dataset.behavior === 'removePromo') {
+            removePromoBlock();
+        }
+    });
+};
 // tourism.js
 // Лабораторна робота: інтеграція JS-функцій у тематику туристичної агенції
 
