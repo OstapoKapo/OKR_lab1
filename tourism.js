@@ -1,4 +1,3 @@
-// --- Лабораторна №2: Події миші, список, меню, поведінка ---
 
 // 1. Події миші
 function mouseAttrHandler(e) {
@@ -69,15 +68,11 @@ window.onload = function() {
         }
     });
 };
-// tourism.js
-// Лабораторна робота: інтеграція JS-функцій у тематику туристичної агенції
 
-// 1. Вітання користувача (index.html)
 function greetUser() {
     alert('Ласкаво просимо до туристичної агенції!');
 }
 
-// 2. Діалог з користувачем для підбору туру (index.html)
 function userTourDialog() {
     let name = prompt('Як вас звати?');
     if (!name) return;
@@ -94,12 +89,10 @@ function userTourDialog() {
         alert('Ви скасували підбір туру.');
     }
 }
-// 3. Вивід інформації про розробника (about.html)
 function showDeveloperInfo(surname, name, position = 'Web-розробник') {
     alert(`Розробник: ${surname} ${name}\nПосада: ${position}`);
 }
 
-// 4. Порівняння двох рядків (gallery.html)
 function compareStrings() {
     let str1 = prompt('Введіть перший напрямок (місто/країна):');
     let str2 = prompt('Введіть другий напрямок (місто/країна):');
@@ -109,7 +102,6 @@ function compareStrings() {
     }
 }
 
-// 5. Зміна фону сторінки на 30 секунд (index.html)
 function changeBackgroundFor30s() {
     let oldBg = document.body.style.background;
     document.body.style.background = 'url(\'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80\') center/cover';
@@ -117,13 +109,10 @@ function changeBackgroundFor30s() {
         document.body.style.background = oldBg;
     }, 30000);
 }
-// 6. Перенаправлення через location (contacts.html)
 function redirectToThankYou() {
-    location.href = 'https://travel.gov.ua/'; // або на вашу сторінку "Дякуємо"
+    location.href = 'https://travel.gov.ua/'; 
 }
 
-// 7. Робота з DOM (index.html, gallery.html)
-// getElementById, innerHTML, outerHTML, textContent
 function updateTourInfo() {
     
     let info = document.getElementById('bottom');
@@ -132,34 +121,28 @@ function updateTourInfo() {
     }
 }
 
-// querySelectorAll, nodeValue/data
-// gallery.html
+
 function highlightGalleryItems() {
     let items = document.querySelectorAll('.gallery-image');
     items.forEach(item => {
         item.style.border = '2px solid orange';
-        // Додаємо alt-текст як підпис
         if (item.alt) {
             item.alt = '[HOT] ' + item.alt;
         }
     });
 }
-// 8. Динамічні зміни через createElement, createTextNode, append, prepend, after, replaceWith, remove (index.html)
 function addPromoBlock() {
-    // index.html
     let promo = document.createElement('div');
     promo.className = 'promo';
     promo.textContent = 'Акція! Знижка 20% на всі тури до Туреччини!';
     document.body.prepend(promo);
 }
 function removePromoBlock() {
-    // index.html
     let promo = document.querySelector('.promo');
     if (promo) promo.remove();
 }
 
 function replaceTourInfo() {
-    // index.html
     let info = document.getElementById('bottom');
     if (info) {
         let newInfo = document.createElement('div');
@@ -169,7 +152,6 @@ function replaceTourInfo() {
     
 }
 
-// gallery.html
 function addReviewAfterGallery() {
     let lastImg = document.querySelectorAll('.gallery-image');
     if (lastImg.length > 0) {
@@ -178,7 +160,6 @@ function addReviewAfterGallery() {
         lastImg[lastImg.length - 1].after(review);
     }
 }
-// document.write (index.html)
 function writeWelcome() {
     document.write('<h2>Вітаємо у нашій туристичній агенції!</h2>');
 }
